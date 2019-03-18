@@ -1,6 +1,6 @@
 # Notes on the setup of open source SDK for RAK5205
 
-1. Run Zephyr configurations from here: https://docs.zephyrproject.org/1.13.0/getting_started/installation_mac.html
+1. Run Zephyr configurations from here: https://docs.zephyrproject.org/1.13.0/getting_started/installation_mac.html and https://docs.zephyrproject.org/latest/getting_started/toolchain_3rd_party_x_compilers.html
 2. Had to install some additional packages:
   1. brew install cmake ninja gperf ccache dfu-util qemu dtc python3
   1.  pip3 install west
