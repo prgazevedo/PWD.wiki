@@ -13,7 +13,8 @@
   8. xpm install --global @gnu-mcu-eclipse/arm-none-eabi-gcc
   Ok now gcc for arm is installed
 2. Download eclipse mcu from: https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases
-3. TODO: make it work
+3. TODO: make it work: https://gnu-mcu-eclipse.github.io/tutorials/hello-arm/
+4. Run a c program for a arm cortex: https://jacobmossberg.se/posts/2018/08/11/run-c-program-bare-metal-on-arm-cortex-m3.html#building
 
 # Notes on the setup of proprietary SDK for RAK5205
 ```

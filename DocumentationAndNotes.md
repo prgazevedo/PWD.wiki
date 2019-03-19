@@ -14,6 +14,12 @@
 - RAK tools download site: https://www.rakwireless.com/en/download/LoRa/WisTrio-LoRa-RAK5205#Tools
 - zephyrproject: https://docs.zephyrproject.org/latest/introduction/index.html
 
+## Other Notes
+
+### LoRa WAN Radio
+
+- Importance of duty cycle in LoraWAN (1% in Europe): https://www.hackster.io/naresh-krish/getting-started-with-the-rak811-lora-node-67f157
+- Duty cycle: https://en.wikipedia.org/wiki/Duty_cycle
 
 ## Forum Discussions
 - RAK5205 Hangs after AT command (Sleep Mode): https://forum.rakwireless.com/t/rak5205-wistrio-lora-hangs-after-the-at-command/67
