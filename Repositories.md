@@ -12,3 +12,6 @@
 
  - **Maxious** - Use LoRaWAN via mbed OS on RAK811 for TTNMapper: https://github.com/maxious/mbed-rak811-ttnmapper
    - Interesting code: https://github.com/maxious/mbed-rak811-ttnmapper/blob/master/main.cpp#L114
+
+ - **Uraich** - Test programmes for RAK5205: https://github.com/uraich/WisTrio_RAK5205
+ 
