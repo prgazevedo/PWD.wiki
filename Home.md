@@ -1,4 +1,7 @@
 Welcome to the PWD wiki!
+
+ - [Plan](Planning)
+
  - [Bookmarks](Bookmarks)
 
  - [Repositories](Repositories)
